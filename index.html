@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Zayton — Levantine mezze &amp; charcoal grill</title>
+<meta name="description" content="Zayton is a Levantine mezze table and charcoal grill in Minya. Twenty small plates, one fire, a table that keeps growing." />
+<meta name="theme-color" content="#1c1b17" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cellipse cx='16' cy='20' rx='7' ry='9' fill='%234d5a33'/%3E%3Cpath d='M16 11c0-4 2-7 5-8' stroke='%234d5a33' stroke-width='2' fill='none'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Amiri:ital,wght@0,400;0,700;1,400&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <script type="module" crossorigin src="./assets/index-U_cILbgT.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-CEKrGHn4.css">
+</head>
+<body class="is-loading">
+
+<div class="grain" aria-hidden="true"></div>
+
+<canvas id="stage" aria-hidden="true"></canvas>
+<div class="stage-fallback" aria-hidden="true"></div>
+
+<header class="topbar">
+  <a class="brand" href="#top" aria-label="Zayton">
+    <span class="brand__mark" aria-hidden="true">
+      <svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.2">
+        <ellipse cx="16" cy="20" rx="7" ry="9"/>
+        <path d="M16 11c0-4 2-7 5-8"/>
+        <path d="M16 13c-2-3-5-4-8-3"/>
+      </svg>
+    </span>
+    <span class="brand__word" data-lang-en>ZAYTON</span>
+    <span class="brand__word" data-lang-ar>زيتون</span>
+  </a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#table" data-i18n="nav.table">The table</a>
+    <a href="#fire" data-i18n="nav.fire">The fire</a>
+    <a href="#menu" data-i18n="nav.menu">Menu</a>
+    <a href="#visit" data-i18n="nav.visit">Visit</a>
+  </nav>
+  <button class="lang" id="lang" type="button" aria-label="Switch language">
+    <span class="lang__opt is-on" data-lang-en>EN</span>
+    <span class="lang__sep" aria-hidden="true">/</span>
+    <span class="lang__opt" data-lang-ar>ع</span>
+  </button>
+</header>
+
+<main id="top">
+
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+      <p class="eyebrow">
+        <span data-i18n="hero.eyebrow">Levantine mezze · charcoal grill · Minya</span>
+      </p>
+      <h1 class="hero__title">
+        <span class="line"><span data-i18n="hero.line1">A table that</span></span>
+        <span class="line"><em><span data-i18n="hero.line2">keeps growing</span></em></span>
+      </h1>
+      <p class="hero__sub" data-i18n="hero.sub">Twenty small plates, one fire, and bread straight from the oven. Zayton is built for the long meal — the kind that starts at eight and ends when the last glass of tea goes cold.</p>
+      <div class="hero__meta">
+        <span data-i18n="hero.meta1">Open daily · 1 pm – 1 am</span>
+        <span class="dot" aria-hidden="true"></span>
+        <span data-i18n="hero.meta2">Corniche El Nil, Minya</span>
+      </div>
+    </div>
+    <div class="cue" aria-hidden="true">
+      <span data-i18n="hero.cue">Scroll</span>
+      <span class="cue__line"></span>
+    </div>
+  </section>
+
+  <section class="table" id="table">
+    <div class="table__sticky">
+      <div class="table__copy">
+        <p class="kicker" data-i18n="table.kicker">01 — The mezze table</p>
+        <h2 data-i18n="table.title">Everything arrives at once</h2>
+        <p data-i18n="table.body">No courses, no order. The tray lands in the middle of the table and the table works around it: hummus with pine nuts, muhammara ground by hand, labneh hung overnight, vine leaves rolled the slow way. You eat with bread and your hands and you keep going.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="fire" id="fire">
+    <canvas class="embers" id="embers" aria-hidden="true"></canvas>
+    <div class="fire__inner">
+      <p class="kicker" data-i18n="fire.kicker">02 — The fire</p>
+      <h2 data-i18n="fire.title">Everything passes<br />through the charcoal</h2>
+      <p data-i18n="fire.body">The grill is lit at noon and never goes out. Skewers of shish taouk, kofta mixed with parsley and onion, lamb chops, halloumi until it blisters. Salt, smoke, lemon. Nothing else.</p>
+      <ul class="fire__list">
+        <li><span data-i18n="fire.item1">Charcoal lit daily at noon</span></li>
+        <li><span data-i18n="fire.item2">Bread baked to order</span></li>
+        <li><span data-i18n="fire.item3">Vegetables over embers, not oil</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="menu" id="menu">
+    <div class="menu__head">
+      <p class="kicker" data-i18n="menu.kicker">03 — The menu</p>
+      <h2 data-i18n="menu.title">Order by the table, not by the plate</h2>
+      <p class="menu__intro" data-i18n="menu.intro">Prices in Egyptian pounds. Kitchen runs until midnight; the grill until one.</p>
+    </div>
+    <div class="menu__nav" id="menu-nav" role="tablist" aria-label="Courses"></div>
+    <div class="menu__body" id="menu-body"></div>
+    <p class="menu__note" data-i18n="menu.note">Ask about the day's fish and whatever came in from the market that morning.</p>
+  </section>
+
+  <section class="visit" id="visit">
+    <div class="visit__col">
+      <p class="kicker" data-i18n="visit.kicker">04 — Visit</p>
+      <h2 data-i18n="visit.title">Come hungry, stay late</h2>
+      <p data-i18n="visit.body">Walk in, or call ahead for the long table at the back. Groups over eight, please give us a day.</p>
+      <div class="visit__actions">
+        <a class="btn btn--solid" id="call" href="tel:+20860000000">
+          <span data-i18n="visit.call">Call to reserve</span>
+        </a>
+        <a class="btn btn--ghost" id="wa" href="#" rel="noopener">
+          <span data-i18n="visit.wa">Get directions</span>
+        </a>
+      </div>
+    </div>
+    <div class="visit__col visit__col--facts">
+      <dl class="facts">
+        <div><dt data-i18n="visit.fact1k">Hours</dt><dd data-i18n="visit.fact1v">Daily, 1 pm – 1 am</dd></div>
+        <div><dt data-i18n="visit.fact2k">Address</dt><dd data-i18n="visit.fact2v">12 Corniche El Nil, Minya, Egypt</dd></div>
+        <div><dt data-i18n="visit.fact3k">Phone</dt><dd data-i18n="visit.fact3v">+20 86 000 0000</dd></div>
+        <div><dt data-i18n="visit.fact4k">Good to know</dt><dd data-i18n="visit.fact4v">Outdoor tables, no smoking inside, card and cash</dd></div>
+      </dl>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <span data-i18n="footer.place">Zayton — Levantine mezze &amp; charcoal grill, Minya</span>
+  <span class="footer__credit">Site by BashNerd Studio</span>
+</footer>
+
+</body>
+</html>
